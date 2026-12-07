@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^21.2.21",
-    "@angular/cli": "~21.2.21",
+    "@angular/cli": "~21.2.32",
     "@angular/compiler-cli": "^21.2.25",
     "@eslint/js": "^10.0.1",
     "@types/semver": "^7.5.6",
